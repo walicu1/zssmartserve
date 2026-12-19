@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZS SMARTSERVE LLC — Under Construction</title>
+    <meta name="description" content="ZS SMARTSERVE LLC — Site Under Construction. Registered in New Jersey, USA.">
+
+    <!-- Inline SVG Favicon & Apple Touch Icon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='borderGrad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='50%25' stop-color='%2306b6d4'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%230a0f1c' stroke='url(%23borderGrad)' stroke-width='4'/%3E%3Cpath d='M35 12L15 36h15l-3 16 22-24H34l1-16z' fill='none' stroke='%2322d3ee' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='16' r='3.5' fill='%2310b981'/%3E%3Ccircle cx='15' cy='48' r='3.5' fill='%23818cf8'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='borderGrad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='50%25' stop-color='%2306b6d4'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%230a0f1c' stroke='url(%23borderGrad)' stroke-width='4'/%3E%3Cpath d='M35 12L15 36h15l-3 16 22-24H34l1-16z' fill='none' stroke='%2322d3ee' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='16' r='3.5' fill='%2310b981'/%3E%3Ccircle cx='15' cy='48' r='3.5' fill='%23818cf8'/%3E%3C/svg%3E">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#0a0f1c',
+                    },
+                    animation: {
+                        'float-slow': 'float 14s ease-in-out infinite',
+                        'float-slower': 'floatReverse 18s ease-in-out infinite',
+                        'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'shimmer': 'shimmer 2.5s linear infinite',
+                        'fade-up': 'fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(35px, -45px) scale(1.06)' },
+                            '66%': { transform: 'translate(-25px, 25px) scale(0.95)' },
+                        },
+                        floatReverse: {
+                            '0%, 100%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '50%': { transform: 'translate(-40px, -30px) scale(1.08)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        },
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(18px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0a0f1c;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        /* Futuristic Full-Bleed Background with CSS Fallback Gradient */
+        .bg-futuristic {
+            background-color: #060a14;
+            background-image:
+                url('bg.jpg'),
+                radial-gradient(circle at 20% 25%, rgba(79, 70, 229, 0.28) 0%, transparent 45%),
+                radial-gradient(circle at 80% 30%, rgba(6, 182, 212, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 50% 85%, rgba(16, 185, 129, 0.18) 0%, transparent 50%),
+                linear-gradient(135deg, #050811 0%, #0a1124 45%, #07131e 100%);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* Subtle high-tech glowing geometric grid */
+        .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, rgba(34, 211, 238, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(99, 102, 241, 0.06) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, #000 35%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, #000 35%, transparent 100%);
+        }
+
+        /* Glassmorphism Card Utility */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card-hover {
+            transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+        }
+        .glass-card-hover:hover {
+            transform: translateY(-3px);
+            border-color: rgba(99, 102, 241, 0.35);
+            background: rgba(30, 41, 59, 0.65);
+        }
+
+        /* Animated Progress Bar Shimmer */
+        .progress-shimmer {
+            background: linear-gradient(
+                90deg,
+                #4f46e5 0%,
+                #06b6d4 40%,
+                #10b981 65%,
+                #67e8f9 80%,
+                #4f46e5 100%
+            );
+            background-size: 200% 100%;
+        }
+
+        /* Custom delay helpers for smooth staggered entrance */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between relative selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <!-- Ambient Background Layer -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+        <!-- Full-bleed Futuristic Image + CSS Fallback Gradient -->
+        <div class="absolute inset-0 bg-futuristic"></div>
+
+        <!-- Dark Translucent Overlay for Crisp Readability -->
+        <div class="absolute inset-0 bg-slate-950/65 backdrop-blur-[2px]"></div>
+
+        <!-- Glowing Geometric Grid Overlay -->
+        <div class="absolute inset-0 bg-grid-pattern"></div>
+
+        <!-- Indigo Orb (Top Left) -->
+        <div class="absolute -top-32 -left-24 w-96 h-96 md:w-[34rem] md:h-[34rem] rounded-full bg-indigo-600/20 blur-[110px] animate-float-slow"></div>
+
+        <!-- Cyan Orb (Center Right) -->
+        <div class="absolute top-1/3 -right-32 w-80 h-80 md:w-[32rem] md:h-[32rem] rounded-full bg-cyan-500/15 blur-[120px] animate-float-slower"></div>
+
+        <!-- Emerald Orb (Bottom Center) -->
+        <div class="absolute -bottom-32 left-1/3 w-80 h-80 md:w-[28rem] md:h-[28rem] rounded-full bg-emerald-500/15 blur-[110px] animate-pulse-slow"></div>
+    </div>
+
+    <!-- Header / Brand Navigation -->
+    <header class="w-full max-w-6xl mx-auto px-5 sm:px-8 pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 opacity-0 animate-fade-up">
+        <!-- Brand Mark & Name -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+            <div class="relative flex items-center justify-center w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-500 via-cyan-500 to-emerald-400 p-[1px] shadow-lg shadow-cyan-500/20 group-hover:shadow-cyan-500/40 transition-shadow duration-300">
+                <div class="w-full h-full bg-midnight rounded-[15px] flex items-center justify-center">
+                    <!-- Minimal Stylized Smart Nodes / Lightning SVG Icon -->
+                    <svg class="w-5 h-5 text-cyan-300 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13 2L4.5 13.5H11.5L10.5 22L19.5 10.5H12.5L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="drop-shadow-[0_0_8px_rgba(34,211,238,0.6)]"/>
+                        <circle cx="19" cy="5" r="1.5" fill="#10b981"/>
+                        <circle cx="5" cy="19" r="1.5" fill="#818cf8"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="flex flex-col">
+                <span class="font-display font-bold text-xl tracking-tight text-white leading-none">
+                    ZS SMARTSERVE LLC
+                </span>
+                <span class="text-xs text-slate-400 tracking-wide mt-0.5">zssmartserve.com</span>
+            </div>
+        </a>
+
+        <!-- Status & Location Badges -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+            <!-- New Jersey Badge -->
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium bg-slate-800/70 text-slate-300 border border-slate-700/70 backdrop-blur-md">
+                <svg class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                New Jersey, USA
+            </span>
+
+            <!-- Under Construction Glowing Badge -->
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 backdrop-blur-md shadow-[0_0_15px_rgba(16,185,129,0.15)]">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+                </span>
+                Under Construction
+            </span>
+        </div>
+    </header>
+
+    <!-- Main Content / Hero Section -->
+    <main class="flex-1 flex flex-col items-center justify-center px-5 sm:px-8 py-12 sm:py-16 w-full max-w-4xl mx-auto text-center">
+        
+        <!-- Headline -->
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] tracking-tight leading-[1.12] text-white opacity-0 animate-fade-up delay-100">
+            Site Under <br class="hidden sm:inline" />
+            <span class="bg-gradient-to-r from-indigo-400 via-cyan-300 to-emerald-400 bg-clip-text text-transparent">
+                Construction.
+            </span>
+        </h1>
+
+        <!-- Glassmorphic Status Container -->
+        <div class="w-full max-w-xl mt-10 glass-card rounded-3xl p-6 sm:p-8 opacity-0 animate-fade-up delay-300">
+            
+            <!-- Animated Progress Indicator -->
+            <div>
+                <div class="flex items-center justify-between text-xs sm:text-sm font-medium mb-2.5">
+                    <span class="flex items-center gap-2 text-slate-200">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-400"></span>
+                        </span>
+                        Building Experience
+                    </span>
+                    <span class="font-display font-bold text-cyan-300">75% Complete</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-800/90 rounded-full overflow-hidden p-[2px] border border-slate-700/60">
+                    <div id="progressBar" class="h-full rounded-full progress-shimmer animate-shimmer transition-all duration-1000 ease-out" style="width: 75%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 Compact Info Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full max-w-3xl mt-10 opacity-0 animate-fade-up delay-400">
+            
+            <!-- Card 1: Domain -->
+            <div class="glass-card glass-card-hover rounded-2xl p-5 text-left flex items-start gap-3.5">
+                <div class="p-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                    </svg>
+                </div>
+                <div>
+                    <p class="text-[11px] uppercase tracking-wider font-semibold text-slate-400">Domain</p>
+                    <p class="text-sm font-semibold text-white mt-0.5 break-all">zssmartserve.com</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Entity -->
+            <div class="glass-card glass-card-hover rounded-2xl p-5 text-left flex items-start gap-3.5">
+                <div class="p-2.5 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                    </svg>
+                </div>
+                <div>
+                    <p class="text-[11px] uppercase tracking-wider font-semibold text-slate-400">Entity</p>
+                    <p class="text-sm font-semibold text-white mt-0.5">ZS SMARTSERVE LLC</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Location -->
+            <div class="glass-card glass-card-hover rounded-2xl p-5 text-left flex items-start gap-3.5">
+                <div class="p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                </div>
+                <div>
+                    <p class="text-[11px] uppercase tracking-wider font-semibold text-slate-400">Location</p>
+                    <p class="text-sm font-semibold text-white mt-0.5">Registered in New Jersey</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full max-w-6xl mx-auto px-5 sm:px-8 py-6 border-t border-slate-800/70 flex items-center justify-center text-xs text-slate-400">
+        <p class="text-center">
+            &copy; 2026 ZS SMARTSERVE LLC. All rights reserved. Registered in the State of New Jersey.
+        </p>
+    </footer>
+</body>
+</html>
